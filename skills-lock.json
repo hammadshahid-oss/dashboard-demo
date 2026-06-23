@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "dashboard": {
+      "source": "bergside/awesome-design-md-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dashboard/SKILL.md",
+      "computedHash": "2bd0e667f40a2512af8711e7f39c01093930dd15572525b03bc3aed211cf9f1e"
+    }
+  }
+}
